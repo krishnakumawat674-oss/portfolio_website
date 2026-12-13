@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Krishna Kumawat — Full Stack Developer</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 11mm 13mm;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: #16161a;
+        font-family: Calibri, "Segoe UI", Arial, sans-serif;
+        font-size: 10.4pt;
+        line-height: 1.32;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 22pt;
+        letter-spacing: 0.04em;
+        line-height: 1;
+      }
+
+      .role {
+        margin-top: 4px;
+        color: #5b21b6;
+        font-size: 10.5pt;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+      }
+
+      .contact {
+        margin-top: 6px;
+        font-size: 10pt;
+      }
+
+      .contact a,
+      .project-links a {
+        color: #5b21b6;
+        text-decoration: underline;
+      }
+
+      h2 {
+        margin: 10px 0 4px;
+        padding-bottom: 1px;
+        border-bottom: 1.5px solid #16161a;
+        font-size: 11pt;
+        letter-spacing: 0.07em;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .project {
+        margin-top: 7px;
+      }
+
+      .project h3 {
+        margin: 0;
+        font-size: 10.6pt;
+      }
+
+      .tech {
+        margin: 1px 0 2px;
+        color: #333;
+        font-size: 10pt;
+      }
+
+      ul {
+        margin: 2px 0 0;
+        padding-left: 16px;
+      }
+
+      li {
+        margin: 0 0 1px;
+      }
+
+      .edu-row {
+        margin-top: 4px;
+      }
+
+      .muted {
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>KRISHNA KUMAWAT</h1>
+      <p class="role">FULL STACK DEVELOPER | MERN STACK</p>
+      <p class="contact">
+        Jaipur, Rajasthan, India |
+        <a href="tel:+917357811654">+91 7357811654</a> |
+        <a href="mailto:krishnakumawat674@gmail.com">krishnakumawat674@gmail.com</a>
+      </p>
+      <p class="contact">
+        <a href="https://www.linkedin.com/in/krishna-kumawat-105659364">LinkedIn</a>
+        |
+        <a href="https://github.com/krishnakumawat674-oss">GitHub</a>
+        |
+        <a href="https://portfolio-website-six-gules-13.vercel.app/">Portfolio</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>PROFESSIONAL SUMMARY</h2>
+      <p>
+        Full stack developer building and deploying MERN applications with React,
+        Node.js, Express, and MongoDB. Hands-on with REST APIs, JWT authentication,
+        protected routes, and CRUD. Shipped a job tracker, a notes app, and a task
+        board, each with its own accounts and a live demo. Seeking a full stack
+        internship or entry-level role.
+      </p>
+    </section>
+
+    <section>
+      <h2>TECHNICAL SKILLS</h2>
+      <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS</p>
+      <p><strong>Backend:</strong> Node.js, Express.js</p>
+      <p><strong>Database:</strong> MongoDB, Mongoose</p>
+      <p><strong>Authentication:</strong> JWT, HTTP-only Cookies, Protected Routes</p>
+      <p><strong>Tools:</strong> Git, GitHub, Vite, VS Code, Vercel</p>
+      <p><strong>Core Concepts:</strong> RESTful APIs, CRUD Operations, API Integration, Responsive Web Design</p>
+    </section>
+
+    <section>
+      <h2>PROJECTS</h2>
+
+      <article class="project">
+        <h3>Job Tracker — Full Stack Web Application</h3>
+        <p class="tech">
+          React.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose
+        </p>
+        <ul>
+          <li>Developed a full-stack application to manage and track job applications.</li>
+          <li>Implemented user registration, login, and JWT authentication using HTTP-only cookies.</li>
+          <li>Created REST APIs with search, sorting, status filtering, pagination, and duplicate-application checks.</li>
+          <li>Added status tracking for Applied, Interview, Rejected, and Offer, with data limited to the signed-in user.</li>
+        </ul>
+        <p class="project-links">
+          <a href="https://job-tracker-frontend-alpha-ivory.vercel.app/login">Live demo</a>
+          |
+          <a href="https://github.com/krishnakumawat674-oss/job_tracker">GitHub</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Notiva — Full Stack Notes Application</h3>
+        <p class="tech">
+          React.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose
+        </p>
+        <ul>
+          <li>Built a notes app with a responsive interface, user registration, and login.</li>
+          <li>Implemented JWT authentication with HTTP-only cookies and protected routes.</li>
+          <li>Added create, edit, delete, pin, archive, and search for a user's own notes.</li>
+          <li>Included input validation and error handling so bad requests fail clearly.</li>
+        </ul>
+        <p class="project-links">
+          <a href="https://notes-app-seven-beige.vercel.app/">Live demo</a>
+          |
+          <a href="https://github.com/krishnakumawat674-oss/notes-app">GitHub</a>
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Zenspace — Task Tracker</h3>
+        <p class="tech">
+          React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT
+        </p>
+        <ul>
+          <li>Built a task board where a user signs up, creates boards, and moves tasks between Todo, Doing, and Done.</li>
+          <li>Implemented registration and login with hashed passwords and JWT.</li>
+          <li>Scoped every board and its tasks to the signed-in user.</li>
+          <li>Supported adding, editing, searching, and deleting tasks, and deleting a board together with its tasks.</li>
+        </ul>
+        <p class="project-links">
+          <a href="https://zenspace-blond-rho.vercel.app/">Live demo</a>
+          |
+          <a href="https://github.com/krishnakumawat674-oss/task-tracker-app">GitHub</a>
+        </p>
+      </article>
+    </section>
+
+    <section>
+      <h2>EDUCATION</h2>
+      <p class="edu-row">
+        <strong>Bachelor of Commerce (B.Com) — Currently Pursuing</strong><br />
+        <span class="muted">R.K. Patni Government College, Kishangarh | Maharshi Dayanand Saraswati University (MDSU)</span><br />
+        Expected Graduation: 2028
+      </p>
+      <p class="edu-row">
+        <strong>Senior Secondary (Class XII) — Commerce</strong><br />
+        <span class="muted">Government Senior Secondary School, Roopangarh | 2024 | 88.40%</span>
+      </p>
+    </section>
+  </body>
+</html>
