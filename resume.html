@@ -6,7 +6,7 @@
     <style>
       @page {
         size: A4;
-        margin: 11mm 13mm;
+        margin: 10mm 12mm;
       }
 
       * {
@@ -15,85 +15,125 @@
 
       body {
         margin: 0;
-        color: #16161a;
+        color: #1c1917;
         font-family: Calibri, "Segoe UI", Arial, sans-serif;
-        font-size: 10.4pt;
-        line-height: 1.32;
+        font-size: 10.5pt;
+        line-height: 1.36;
+      }
+
+      a {
+        color: #5b21b6;
+        text-decoration: underline;
+      }
+
+      .banner {
+        background: #4c1d95;
+        color: #fff;
+        border-radius: 12px;
+        padding: 12px 16px 11px;
+      }
+
+      .banner a {
+        color: #fff;
       }
 
       h1 {
         margin: 0;
         font-size: 22pt;
-        letter-spacing: 0.04em;
+        letter-spacing: 0.03em;
         line-height: 1;
       }
 
       .role {
-        margin-top: 4px;
-        color: #5b21b6;
-        font-size: 10.5pt;
+        margin: 6px 0 0;
+        color: #ddd6fe;
+        font-size: 11pt;
         font-weight: 700;
-        letter-spacing: 0.06em;
+        letter-spacing: 0.05em;
       }
 
       .contact {
-        margin-top: 6px;
-        font-size: 10pt;
-      }
-
-      .contact a,
-      .project-links a {
-        color: #5b21b6;
-        text-decoration: underline;
+        margin: 8px 0 0;
+        font-size: 10.5pt;
       }
 
       h2 {
-        margin: 10px 0 4px;
-        padding-bottom: 1px;
-        border-bottom: 1.5px solid #16161a;
-        font-size: 11pt;
-        letter-spacing: 0.07em;
+        margin: 11px 0 6px;
+        padding-bottom: 2px;
+        border-bottom: 2px solid #ddd6fe;
+        color: #5b21b6;
+        font-size: 11.5pt;
+        letter-spacing: 0.08em;
       }
 
       p {
         margin: 0;
       }
 
+      .summary {
+        margin: 0;
+      }
+
+      .skills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3px 20px;
+        background: #f5f3ff;
+        border: 1px solid #ddd6fe;
+        border-radius: 10px;
+        padding: 8px 12px;
+      }
+
+      .skills p.wide {
+        grid-column: 1 / -1;
+      }
+
       .project {
-        margin-top: 7px;
+        margin-top: 8px;
+        padding: 2px 0 2px 12px;
+        border-left: 3px solid #7c3aed;
       }
 
       .project h3 {
         margin: 0;
-        font-size: 10.6pt;
+        color: #1c1917;
+        font-size: 11.25pt;
       }
 
       .tech {
-        margin: 1px 0 2px;
-        color: #333;
-        font-size: 10pt;
+        margin: 3px 0 4px;
+        color: #57534e;
+        font-size: 10.25pt;
       }
 
       ul {
-        margin: 2px 0 0;
-        padding-left: 16px;
+        margin: 0;
+        padding-left: 18px;
       }
 
       li {
-        margin: 0 0 1px;
+        margin: 0 0 3px;
       }
 
-      .edu-row {
+      .project-links {
         margin-top: 4px;
       }
 
+      .edu-row {
+        margin-top: 8px;
+      }
+
+      .edu-row + .edu-row {
+        margin-top: 8px;
+      }
+
       .muted {
-        color: #333;
+        color: #44403c;
       }
     </style>
   </head>
   <body>
-    <header>
+    <header class="banner">
       <h1>KRISHNA KUMAWAT</h1>
       <p class="role">FULL STACK DEVELOPER | MERN STACK</p>
       <p class="contact">
@@ -112,7 +152,7 @@
 
     <section>
       <h2>PROFESSIONAL SUMMARY</h2>
-      <p>
+      <p class="summary">
         Full stack developer building and deploying MERN applications with React,
         Node.js, Express, and MongoDB. Hands-on with REST APIs, JWT authentication,
         protected routes, and CRUD. Shipped a job tracker, a notes app, and a task
@@ -123,12 +163,14 @@
 
     <section>
       <h2>TECHNICAL SKILLS</h2>
-      <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS</p>
-      <p><strong>Backend:</strong> Node.js, Express.js</p>
-      <p><strong>Database:</strong> MongoDB, Mongoose</p>
-      <p><strong>Authentication:</strong> JWT, HTTP-only Cookies, Protected Routes</p>
-      <p><strong>Tools:</strong> Git, GitHub, Vite, VS Code, Vercel</p>
-      <p><strong>Core Concepts:</strong> RESTful APIs, CRUD Operations, API Integration, Responsive Web Design</p>
+      <div class="skills">
+        <p class="wide"><strong>Frontend:</strong> HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS</p>
+        <p><strong>Backend:</strong> Node.js, Express.js</p>
+        <p><strong>Database:</strong> MongoDB, Mongoose</p>
+        <p class="wide"><strong>Authentication:</strong> JWT, HTTP-only Cookies, Protected Routes</p>
+        <p class="wide"><strong>Tools:</strong> Git, GitHub, Vite, VS Code, Vercel</p>
+        <p class="wide"><strong>Core Concepts:</strong> RESTful APIs, CRUD, API Integration, Responsive Web Design</p>
+      </div>
     </section>
 
     <section>
@@ -136,14 +178,11 @@
 
       <article class="project">
         <h3>Job Tracker — Full Stack Web Application</h3>
-        <p class="tech">
-          React.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose
-        </p>
+        <p class="tech">React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose</p>
         <ul>
-          <li>Developed a full-stack application to manage and track job applications.</li>
-          <li>Implemented user registration, login, and JWT authentication using HTTP-only cookies.</li>
-          <li>Created REST APIs with search, sorting, status filtering, pagination, and duplicate-application checks.</li>
-          <li>Added status tracking for Applied, Interview, Rejected, and Offer, with data limited to the signed-in user.</li>
+          <li>Built an app to track job applications through Applied, Interview, Rejected, and Offer.</li>
+          <li>Added registration, login, and JWT authentication with HTTP-only cookies, limited to each user's own records.</li>
+          <li>Created REST APIs with search, sorting, status filters, pagination, and duplicate-application checks.</li>
         </ul>
         <p class="project-links">
           <a href="https://job-tracker-frontend-alpha-ivory.vercel.app/login">Live demo</a>
@@ -154,14 +193,11 @@
 
       <article class="project">
         <h3>Notiva — Full Stack Notes Application</h3>
-        <p class="tech">
-          React.js, JavaScript, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose
-        </p>
+        <p class="tech">React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose</p>
         <ul>
-          <li>Built a notes app with a responsive interface, user registration, and login.</li>
-          <li>Implemented JWT authentication with HTTP-only cookies and protected routes.</li>
+          <li>Built a notes app with registration, login, JWT cookies, and protected routes.</li>
           <li>Added create, edit, delete, pin, archive, and search for a user's own notes.</li>
-          <li>Included input validation and error handling so bad requests fail clearly.</li>
+          <li>Included input validation and error handling on a responsive React interface.</li>
         </ul>
         <p class="project-links">
           <a href="https://notes-app-seven-beige.vercel.app/">Live demo</a>
@@ -172,13 +208,10 @@
 
       <article class="project">
         <h3>Zenspace — Task Tracker</h3>
-        <p class="tech">
-          React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT
-        </p>
+        <p class="tech">React.js, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT</p>
         <ul>
           <li>Built a task board where a user signs up, creates boards, and moves tasks between Todo, Doing, and Done.</li>
-          <li>Implemented registration and login with hashed passwords and JWT.</li>
-          <li>Scoped every board and its tasks to the signed-in user.</li>
+          <li>Added registration and login with hashed passwords and JWT, so boards stay private to that user.</li>
           <li>Supported adding, editing, searching, and deleting tasks, and deleting a board together with its tasks.</li>
         </ul>
         <p class="project-links">
